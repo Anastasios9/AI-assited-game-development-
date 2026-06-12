@@ -3,6 +3,7 @@
 A retro arcade-style vertical climbing game inspired by Donkey Kong, built with Python and Pygame. The game collects player performance data and visualizes it in a built-in analytics dashboard.
 
 ## Quick Start
+Download and open localy on visual studio code does not run on GitHub 
 
 1. **Install Python 3.9+** (if not already installed)
 2. **Install dependencies:**
